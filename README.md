@@ -8,7 +8,7 @@ Usa el sensor óptico del Joy-Con 2 derecho de Nintendo Switch 2 como mouse en W
 
 ### Origen del proyecto y limitación
 
-El proyecto nació para jugar **League of Legends (LoL)** con el Joy-Con 2 como mouse. En las pruebas del proyecto, **Riot Vanguard no permitió usarlo dentro de LoL**. Se comparte como una herramienta de mouse para Windows, no como una opción compatible con LoL.
+Empecé este proyecto para jugar **League of Legends** con el Joy-Con 2 como mouse. En mis pruebas, **Riot Vanguard no permitió usarlo dentro del juego**, así que dejé de trabajar en la compatibilidad con LoL. Comparto lo que sí quedó: una herramienta que reconoce el **Joy-Con 2 derecho** por Bluetooth LE y permite usarlo como mouse en Windows.
 
 ### Ejecutar en Windows
 
@@ -25,13 +25,16 @@ Si tu instalación no incluye el lanzador `py`, usa `python` para crear el entor
 
 Activa Bluetooth LE, cierra la ventana **Agregar dispositivo**, mantén presionado **SYNC** en el Joy-Con hasta que parpadeen las luces y apoya el sensor en una superficie mate. Cuando aparezca **RECIBIENDO DATOS** en la consola, mueve el mando sobre la superficie.
 
-| Control | Acción |
+### Mapeo del Joy-Con 2 derecho
+
+| Control | Función |
 | --- | --- |
-| R / ZR | Clic izquierdo / derecho |
-| Palanca | Desplazamiento vertical |
-| I | Movimiento suavizado o directo |
-| D | Diagnóstico de movimiento durante 15 segundos |
-| Q | Salir (con la consola enfocada) |
+| Sensor óptico | Desliza el Joy-Con sobre una superficie mate para mover el cursor. |
+| R | Clic izquierdo. Mantenlo presionado para arrastrar. |
+| ZR | Clic derecho. |
+| Palanca arriba / abajo | Rueda del mouse: desplaza la página hacia arriba / abajo. |
+
+Con la consola enfocada: **I** alterna entre movimiento suavizado y directo, **D** inicia un diagnóstico de 15 segundos y **Q** cierra el programa.
 
 Si no lo detecta, verifica que sea el **Joy-Con 2 derecho**, confirma que Bluetooth esté activo y pulsa SYNC otra vez. El registro local se guarda en `%LOCALAPPDATA%\JoyCon2Mouse\ultima_sesion.txt`. No se incluye en el paquete. El EXE no trae los archivos .py sueltos, pero no protege el código contra extracción.
 
@@ -45,7 +48,7 @@ Use the optical sensor on the right Nintendo Switch 2 Joy-Con 2 as a Windows mou
 
 ### Project background and limitation
 
-The project started as a way to play **League of Legends (LoL)** with the Joy-Con 2 as a mouse. In the project's tests, **Riot Vanguard did not allow it to work in LoL**. It is shared as a Windows mouse utility, not as a LoL-compatible tool.
+I started this project to play **League of Legends** with a Joy-Con 2 as a mouse. In my tests, **Riot Vanguard did not allow it to work in the game**, so I stopped working on LoL compatibility. I am sharing what did work: a tool that detects the **right Joy-Con 2** over Bluetooth LE and lets you use it as a mouse in Windows.
 
 ### Run on Windows
 
@@ -54,13 +57,16 @@ The project started as a way to play **League of Legends (LoL)** with the Joy-Co
 
 Enable Bluetooth LE, close Windows' **Add device** window, hold **SYNC** until the lights flash, and rest the controller on a matte surface. When the console displays **RECIBIENDO DATOS**, slide the controller across the surface.
 
+### Right Joy-Con 2 mapping
+
 | Control | Action |
 | --- | --- |
-| R / ZR | Left / right click |
-| Stick | Vertical scroll |
-| I | Toggle smoothing |
-| D | Run a 15-second movement diagnostic |
-| Q | Quit (with the console focused) |
+| Optical sensor | Slide the Joy-Con on a matte surface to move the pointer. |
+| R | Left click. Hold it down to drag. |
+| ZR | Right click. |
+| Stick up / down | Mouse wheel: scroll up / down. |
+
+With the console focused: **I** toggles between smoothed and direct movement, **D** starts a 15-second diagnostic, and **Q** quits.
 
 If the controller isn't found, check that it is the **right Joy-Con 2**, confirm Bluetooth is on, and press SYNC again. The local log is stored at `%LOCALAPPDATA%\JoyCon2Mouse\ultima_sesion.txt` and is not shipped. The EXE does not include loose .py files, but it is not protection against code extraction.
 
